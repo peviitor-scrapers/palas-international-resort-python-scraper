@@ -8,9 +8,9 @@
 | Brand | Palas International Resort |
 | Website | https://www.hotelinternationaliasi.ro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-11-30 |
+| LastScraped | 2026-12-02 |
 
-## Jobs (10)
+## Jobs (7)
 
 ### CURIER
 
@@ -20,12 +20,10 @@
 - **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, liceal-liceu-de-specialitate, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
-### LUCRATOR BUCATARIE (SPALATOR VASE MARI)
+### Curier
 
-- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3427359](https://mediere.anofm.ro/app/module/mediere/job/3427359)
-- **Location**: IASI
-- **Work Mode**: on-site
-- **Tags**: restaurante, absolventi, cu-norma-intreaga, cu-durata-nedeterminata, sediu, profesional-scoala-profesionala, experienta-medie-intre-3-si-5-ani
+- **URL**: [https://www.jobrapid.ro/locuri-de-munca/curier-in-iasi-1733390.html](https://www.jobrapid.ro/locuri-de-munca/curier-in-iasi-1733390.html)
+- **Location**: Iaşi
 - **Status**: scraped
 
 ### CURIER
@@ -37,18 +35,6 @@
 ### Curier
 
 - **URL**: [https://jobica.ro/job/curier-iasi-anofm-3448492](https://jobica.ro/job/curier-iasi-anofm-3448492)
-- **Location**: Iasi
-- **Status**: scraped
-
-### LUCRATOR BUCATARIE (SPALATOR VASE MARI)
-
-- **URL**: [https://bebee.com/ro/jobs/lucrator-bucatarie-spalator-vase-mari-palas-international-resort-srl-iasi--techmap_ro_3427359](https://bebee.com/ro/jobs/lucrator-bucatarie-spalator-vase-mari-palas-international-resort-srl-iasi--techmap_ro_3427359)
-- **Location**: IASI
-- **Status**: scraped
-
-### Lucrator bucatarie (spalator vase mari)
-
-- **URL**: [https://jobica.ro/job/lucrator-bucatarie-iasi-anofm-3427359](https://jobica.ro/job/lucrator-bucatarie-iasi-anofm-3427359)
 - **Location**: Iasi
 - **Status**: scraped
 
@@ -66,14 +52,6 @@
 - **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, liceal-liceu-de-specialitate, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
-### Lucrător bucătărie (spălător vase mari)
-
-- **URL**: [https://cauta.ro/locuri-de-munca/anunt/lucrator-bucatarie-spalator-vase-mari-iasi-3427359](https://cauta.ro/locuri-de-munca/anunt/lucrator-bucatarie-spalator-vase-mari-iasi-3427359)
-- **Location**: IASI
-- **Work Mode**: on-site
-- **Tags**: restaurante, absolventi, cu-norma-intreaga, cu-durata-nedeterminata, sediu, profesional-scoala-profesionala, experienta-medie-intre-3-si-5-ani
-- **Status**: scraped
-
 ### Lucrator Bucatarie (spalator Vase Mari)
 
 - **URL**: [https://www.jobradar24.ro/anunt/lucrator-bucatarie-spalator-vase-mari-gmk6d0](https://www.jobradar24.ro/anunt/lucrator-bucatarie-spalator-vase-mari-gmk6d0)
@@ -81,4 +59,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-11-30T17:57:50Z_
+_Generated at 2026-12-02T00:49:45Z_
