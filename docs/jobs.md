@@ -8,7 +8,7 @@
 | Brand | Palas International Resort |
 | Website | https://www.hotelinternationaliasi.ro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-02 |
+| LastScraped | 2026-12-03 |
 
 ## Jobs (7)
 
@@ -46,17 +46,17 @@
 
 ### Curier
 
+- **URL**: [https://emprego.com/jobs/curier-9225cd34-dbda-4c48-bc99-5ea9a8c9c10e#apply](https://emprego.com/jobs/curier-9225cd34-dbda-4c48-bc99-5ea9a8c9c10e#apply)
+- **Location**: Iasi
+- **Status**: scraped
+
+### Curier
+
 - **URL**: [https://cauta.ro/locuri-de-munca/anunt/curier-iasi-3448492](https://cauta.ro/locuri-de-munca/anunt/curier-iasi-3448492)
 - **Location**: IASI
 - **Work Mode**: on-site
 - **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, liceal-liceu-de-specialitate, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
-### Lucrator Bucatarie (spalator Vase Mari)
-
-- **URL**: [https://www.jobradar24.ro/anunt/lucrator-bucatarie-spalator-vase-mari-gmk6d0](https://www.jobradar24.ro/anunt/lucrator-bucatarie-spalator-vase-mari-gmk6d0)
-- **Location**: Iasi
-- **Status**: scraped
-
 ---
-_Generated at 2026-12-02T00:49:45Z_
+_Generated at 2026-12-03T05:59:57Z_
