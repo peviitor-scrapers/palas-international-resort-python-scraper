@@ -8,9 +8,17 @@
 | Brand | Palas International Resort |
 | Website | https://www.hotelinternationaliasi.ro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-04 |
+| LastScraped | 2026-12-05 |
 
-## Jobs (6)
+## Jobs (11)
+
+### CAMERISTA HOTEL
+
+- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3463946](https://mediere.anofm.ro/app/module/mediere/job/3463946)
+- **Location**: IASI
+- **Work Mode**: on-site
+- **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, profesional-scoala-profesionala, fara-experienta-0-ani
+- **Status**: scraped
 
 ### CURIER
 
@@ -18,6 +26,12 @@
 - **Location**: IASI
 - **Work Mode**: on-site
 - **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, liceal-liceu-de-specialitate, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
+
+### Camerista hotel
+
+- **URL**: [https://jobica.ro/job/camerista-hotel-iasi-anofm-3463946](https://jobica.ro/job/camerista-hotel-iasi-anofm-3463946)
+- **Location**: Iasi
 - **Status**: scraped
 
 ### CURIER
@@ -29,6 +43,18 @@
 ### Curier
 
 - **URL**: [https://jobica.ro/job/curier-iasi-anofm-3448492](https://jobica.ro/job/curier-iasi-anofm-3448492)
+- **Location**: Iasi
+- **Status**: scraped
+
+### Camerista Hotel
+
+- **URL**: [https://emprego.com/jobs/camerista-hotel-8c76f9f1-bddb-49bc-b1c6-9cdf5b8a685d](https://emprego.com/jobs/camerista-hotel-8c76f9f1-bddb-49bc-b1c6-9cdf5b8a685d)
+- **Location**: Iasi
+- **Status**: scraped
+
+### Camerista Hotel
+
+- **URL**: [https://emprego.com/jobs/camerista-hotel-8c76f9f1-bddb-49bc-b1c6-9cdf5b8a685d#apply](https://emprego.com/jobs/camerista-hotel-8c76f9f1-bddb-49bc-b1c6-9cdf5b8a685d#apply)
 - **Location**: Iasi
 - **Status**: scraped
 
@@ -44,6 +70,14 @@
 - **Location**: Iasi
 - **Status**: scraped
 
+### Cameristă hotel
+
+- **URL**: [https://cauta.ro/locuri-de-munca/anunt/camerista-hotel-iasi-3463946](https://cauta.ro/locuri-de-munca/anunt/camerista-hotel-iasi-3463946)
+- **Location**: IASI
+- **Work Mode**: on-site
+- **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, profesional-scoala-profesionala, fara-experienta-0-ani
+- **Status**: scraped
+
 ### Curier
 
 - **URL**: [https://cauta.ro/locuri-de-munca/anunt/curier-iasi-3448492](https://cauta.ro/locuri-de-munca/anunt/curier-iasi-3448492)
@@ -53,4 +87,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-04T06:41:19Z_
+_Generated at 2026-12-05T14:58:42Z_
