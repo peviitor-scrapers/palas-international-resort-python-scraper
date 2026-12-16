@@ -10,7 +10,7 @@
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
 | LastScraped | 2026-12-16 |
 
-## Jobs (12)
+## Jobs (11)
 
 ### CAMERISTA HOTEL
 
@@ -64,12 +64,6 @@
 - **Location**: Iasi
 - **Status**: scraped
 
-### Curier
-
-- **URL**: [https://emprego.com/jobs/curier-9225cd34-dbda-4c48-bc99-5ea9a8c9c10e](https://emprego.com/jobs/curier-9225cd34-dbda-4c48-bc99-5ea9a8c9c10e)
-- **Location**: Iasi
-- **Status**: scraped
-
 ### Camerista Hotel
 
 - **URL**: [https://emprego.com/jobs/camerista-hotel-8c76f9f1-bddb-49bc-b1c6-9cdf5b8a685d#apply](https://emprego.com/jobs/camerista-hotel-8c76f9f1-bddb-49bc-b1c6-9cdf5b8a685d#apply)
@@ -93,4 +87,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-16T01:47:21Z_
+_Generated at 2026-12-16T16:32:24Z_
