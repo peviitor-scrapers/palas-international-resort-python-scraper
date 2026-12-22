@@ -8,7 +8,7 @@
 | Brand | Palas International Resort |
 | Website | https://www.hotelinternationaliasi.ro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-21 |
+| LastScraped | 2026-12-22 |
 
 ## Jobs (9)
 
@@ -75,4 +75,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-21T13:55:04Z_
+_Generated at 2026-12-22T13:16:02Z_
