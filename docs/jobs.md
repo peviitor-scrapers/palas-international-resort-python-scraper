@@ -8,9 +8,9 @@
 | Brand | Palas International Resort |
 | Website | https://www.hotelinternationaliasi.ro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-25 |
+| LastScraped | 2026-12-26 |
 
-## Jobs (9)
+## Jobs (7)
 
 ### CAMERISTA HOTEL
 
@@ -28,22 +28,10 @@
 - **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, liceal-liceu-de-specialitate, experienta-putina-mai-putin-de-3-ani
 - **Status**: scraped
 
-### Camerista hotel
-
-- **URL**: [https://jobica.ro/job/camerista-hotel-iasi-anofm-3463946](https://jobica.ro/job/camerista-hotel-iasi-anofm-3463946)
-- **Location**: Iasi
-- **Status**: scraped
-
 ### CURIER
 
 - **URL**: [https://bebee.com/ro/jobs/curier-palas-international-resort-srl-iasi--techmap_ro_3448492](https://bebee.com/ro/jobs/curier-palas-international-resort-srl-iasi--techmap_ro_3448492)
 - **Location**: IASI
-- **Status**: scraped
-
-### Curier
-
-- **URL**: [https://jobica.ro/job/curier-iasi-anofm-3448492](https://jobica.ro/job/curier-iasi-anofm-3448492)
-- **Location**: Iasi
 - **Status**: scraped
 
 ### Camerista Hotel
@@ -75,4 +63,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-25T12:53:50Z_
+_Generated at 2026-12-26T12:13:22Z_
