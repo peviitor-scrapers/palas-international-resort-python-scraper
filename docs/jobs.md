@@ -8,9 +8,9 @@
 | Brand | Palas International Resort |
 | Website | https://www.hotelinternationaliasi.ro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-28 |
+| LastScraped | 2026-12-29 |
 
-## Jobs (9)
+## Jobs (7)
 
 ### CAMERISTA HOTEL
 
@@ -58,21 +58,5 @@
 - **Location**: Iasi
 - **Status**: scraped
 
-### Cameristă hotel
-
-- **URL**: [https://cauta.ro/locuri-de-munca/anunt/camerista-hotel-iasi-3463946](https://cauta.ro/locuri-de-munca/anunt/camerista-hotel-iasi-3463946)
-- **Location**: IASI
-- **Work Mode**: on-site
-- **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, profesional-scoala-profesionala, fara-experienta-0-ani
-- **Status**: scraped
-
-### Curier
-
-- **URL**: [https://cauta.ro/locuri-de-munca/anunt/curier-iasi-3448492](https://cauta.ro/locuri-de-munca/anunt/curier-iasi-3448492)
-- **Location**: IASI
-- **Work Mode**: on-site
-- **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, liceal-liceu-de-specialitate, experienta-putina-mai-putin-de-3-ani
-- **Status**: scraped
-
 ---
-_Generated at 2026-12-28T15:15:18Z_
+_Generated at 2026-12-29T14:19:44Z_
