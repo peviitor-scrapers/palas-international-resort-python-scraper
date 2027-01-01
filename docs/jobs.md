@@ -8,9 +8,9 @@
 | Brand | Palas International Resort |
 | Website | https://www.hotelinternationaliasi.ro |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-31 |
+| LastScraped | 2027-01-01 |
 
-## Jobs (9)
+## Jobs (5)
 
 ### CAMERISTA HOTEL
 
@@ -20,29 +20,9 @@
 - **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, profesional-scoala-profesionala, fara-experienta-0-ani
 - **Status**: scraped
 
-### CURIER
-
-- **URL**: [https://mediere.anofm.ro/app/module/mediere/job/3448492](https://mediere.anofm.ro/app/module/mediere/job/3448492)
-- **Location**: IASI
-- **Work Mode**: on-site
-- **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, liceal-liceu-de-specialitate, experienta-putina-mai-putin-de-3-ani
-- **Status**: scraped
-
 ### Camerista hotel
 
 - **URL**: [https://jobica.ro/job/camerista-hotel-iasi-anofm-3463946](https://jobica.ro/job/camerista-hotel-iasi-anofm-3463946)
-- **Location**: Iasi
-- **Status**: scraped
-
-### CURIER
-
-- **URL**: [https://bebee.com/ro/jobs/curier-palas-international-resort-srl-iasi--techmap_ro_3448492](https://bebee.com/ro/jobs/curier-palas-international-resort-srl-iasi--techmap_ro_3448492)
-- **Location**: IASI
-- **Status**: scraped
-
-### Curier
-
-- **URL**: [https://jobica.ro/job/curier-iasi-anofm-3448492](https://jobica.ro/job/curier-iasi-anofm-3448492)
 - **Location**: Iasi
 - **Status**: scraped
 
@@ -66,13 +46,5 @@
 - **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, profesional-scoala-profesionala, fara-experienta-0-ani
 - **Status**: scraped
 
-### Curier
-
-- **URL**: [https://cauta.ro/locuri-de-munca/anunt/curier-iasi-3448492](https://cauta.ro/locuri-de-munca/anunt/curier-iasi-3448492)
-- **Location**: IASI
-- **Work Mode**: on-site
-- **Tags**: turism-alimentatie, absolventi, cu-norma-intreaga, cu-durata-determinata, sediu, liceal-liceu-de-specialitate, experienta-putina-mai-putin-de-3-ani
-- **Status**: scraped
-
 ---
-_Generated at 2026-12-31T13:43:43Z_
+_Generated at 2027-01-01T14:16:59Z_
